@@ -13,7 +13,7 @@ Always returns *Jeff*.
 Will repeat after you.
 
 # What is a {w:noun}?
-Currently unimplemented. Will respond with *I don't know, why are you asking me?*
+Currently unimplemented. Will respond with *I don't know, why are you asking me?*.
 
 # Am I {w:adjective}?
 JeffBot will use its all-knowing power to give you an uninformed answer.
@@ -24,8 +24,14 @@ JeffBot will tell you a bit about itself.
 # Something funny
 Try it, I dare you.
 
+# I'm a {w:noun}
+Are you now?
+
+# I am a {w:noun}
+See above.
+
 # I'm {w:adjective}
 Hi adjective, I'm dad.
 
 # I am {w:adjective}
-See above
+See above.
