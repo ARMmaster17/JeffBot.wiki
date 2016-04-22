@@ -9,6 +9,9 @@ If JeffBot doesn't understand you, it will reply with *My name Jeff*.
 # What is your name?
 Always returns *Jeff*.
 
+# My name is {w:name}
+Tell JeffBot your name. He won't mock you for it.
+
 # Say something funny
 Something funny.
 
