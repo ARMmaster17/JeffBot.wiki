@@ -1,0 +1,31 @@
+JeffBot is a dumb bot, but he does know quite a few phrases.
+
+For each phrase, `{w}` means a single word, and `{s}` means a string of words of any length.
+
+Note that JeffBot usually doesn't like symbols (but he can deal with standard grammatical items such as apostrophes, commas, and punctuation.
+
+If JeffBot doesn't understand you, it will reply with *My name Jeff*.
+
+# What is your name?
+Always returns *Jeff*.
+
+# Say {s}
+Will repeat after you.
+
+# What is a {w:noun}?
+Currently unimplemented. Will respond with *I don't know, why are you asking me?*
+
+# Am I {w:adjective}?
+JeffBot will use its all-knowing power to give you an uninformed answer.
+
+# Are you {w:adjective}?
+JeffBot will tell you a bit about itself.
+
+# Something funny
+Try it, I dare you.
+
+# I'm {w:adjective}
+Hi adjective, I'm dad.
+
+# I am {w:adjective}
+See above
