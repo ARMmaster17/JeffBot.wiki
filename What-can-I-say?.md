@@ -24,6 +24,9 @@ JeffBot will tell you a bit about itself.
 # Something funny
 Try it, I dare you.
 
+# Something nice
+See above.
+
 # I'm a {w:noun}
 Are you now?
 
