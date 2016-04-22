@@ -1,8 +1,8 @@
 JeffBot is a dumb bot, but he does know quite a few phrases.
 
-For each phrase, `{w}` means a single word, and `{s}` means a string of words of any length.
+For each phrase, `{w}` means a single word, and `{s}` means a string of words of any length. In some cases, you may see a `:` followed by another word. These are just tips to make JeffBot's responses sound more grammatically correct.
 
-Note that JeffBot usually doesn't like symbols (but he can deal with standard grammatical items such as apostrophes, commas, and punctuation.
+Note that JeffBot usually doesn't like symbols (but he can deal with standard grammatical items such as apostrophes, commas, and punctuation).
 
 If JeffBot doesn't understand you, it will reply with *My name Jeff*.
 
