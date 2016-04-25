@@ -6,4 +6,4 @@ JeffBot has a simple API. Simply POST to `https://jeffchatbot.herokuapp.com/api/
 # Ruby
     require 'rest-client'
     
-    puts RestClient.post('https://jeffchatbot.herokuapp.com/api/v1/post', "Your query here")
+    puts RestClient.post('https://jeffchatbot.herokuapp.com/api/v1/post', "arg" => "Your query here")
