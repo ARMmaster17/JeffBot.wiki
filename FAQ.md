@@ -17,3 +17,9 @@ Nope. We were dumb enough to let the internet train JeffBot. On top of that, it 
 
 ## Will you ever release a SFW version?
 No.
+
+## Do I have to use the website?
+Nope. We have an official [GroupMe group](https://groupme.com/join_group/21478794/zYbvId). Soon, you'll also be able to talk to JeffBot through Twitter and Kik.
+
+## Is JeffBot a danger to humanity?
+As long as it doesn't gain metacognition, we should be fine.
