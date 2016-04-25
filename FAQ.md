@@ -18,6 +18,9 @@ Nope. We were dumb enough to let the internet train JeffBot. On top of that, it 
 ## Will you ever release a SFW version?
 No.
 
+## Are you ever going to take JeffBot down like Microsoft did with Tay?
+We have a NSFW disclaimer and nothing to lose (and no PR department that has to clean up the mess). We'll keep JeffBot up for as long as we like!
+
 ## Do I have to use the website?
 Nope. We have an official [GroupMe group](https://groupme.com/join_group/21478794/zYbvId). Soon, you'll also be able to talk to JeffBot through Twitter and Kik.
 
