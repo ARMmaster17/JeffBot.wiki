@@ -23,3 +23,6 @@ Nope. We have an official [GroupMe group](https://groupme.com/join_group/2147879
 
 ## Is JeffBot a danger to humanity?
 As long as it doesn't gain metacognition, we should be fine.
+
+## Why is this project bad?
+JeffBot was originally a weekend project. Due to the request of multiple developers, it is now here on GitHub for all to see. Because it was meant to be a simple "test", it's probably a little rough around the edges. If you see something you can fix, feel free to contribute!
